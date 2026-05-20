@@ -46,6 +46,11 @@
             <span>갤러리</span>
           </a>
         </li>
+        <li>
+          <a href="#" class="nav__link" data-page="games" id="navGames">
+            <span>게임</span>
+          </a>
+        </li>
       </ul>
       <button class="nav__toggle" id="navToggle" aria-label="메뉴 토글">
         <span></span>
@@ -338,6 +343,95 @@
     </section>
 
     <!-- Footer (Gallery Page) -->
+    <footer class="footer">
+      <div class="container">
+        <p class="footer__text">
+          © 2026 이승재. Made with <span class="footer__heart">♥</span> All rights reserved.
+        </p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ══════════════════════════════════════ -->
+  <!-- GAMES PAGE -->
+  <!-- ══════════════════════════════════════ -->
+  <main class="page" id="gamesPage">
+
+    <section class="gallery-hero">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Play & Fun</span>
+          <h2 class="section-title">🎮 게임 존</h2>
+          <p class="section-subtitle">잠깐 쉬어가며 재미있는 게임을 즐겨보세요!</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="games section-padding" style="padding-top: 20px;">
+      <div class="container">
+        <div class="games__grid">
+
+          <!-- Memory Game Card -->
+          <a href="memory-game.html" class="game-card reveal-scale" style="--stagger-index: 0;" id="memoryGameCard" target="_blank">
+            <div class="game-card__visual game-card__visual--memory">
+              <div class="game-card__float-icons">
+                <span style="--i:0">🦊</span>
+                <span style="--i:1">🐼</span>
+                <span style="--i:2">🦄</span>
+                <span style="--i:3">💎</span>
+                <span style="--i:4">🌈</span>
+                <span style="--i:5">🎯</span>
+              </div>
+              <div class="game-card__emoji-big">🧠</div>
+            </div>
+            <div class="game-card__info">
+              <h3 class="game-card__title">메모리 게임</h3>
+              <p class="game-card__desc">카드를 뒤집어 같은 짝을 찾아보세요! 콤보 시스템과 난이도 선택이 가능합니다.</p>
+              <div class="game-card__tags">
+                <span class="game-card__tag">🎴 카드 매칭</span>
+                <span class="game-card__tag">🔥 콤보</span>
+                <span class="game-card__tag">⏱️ 타이머</span>
+              </div>
+              <div class="game-card__play">
+                <span>플레이하기</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </div>
+            </div>
+          </a>
+
+          <!-- Brick Breaker Card -->
+          <a href="brick-breaker.html" class="game-card reveal-scale" style="--stagger-index: 1;" id="brickBreakerCard" target="_blank">
+            <div class="game-card__visual game-card__visual--brick">
+              <div class="game-card__float-icons">
+                <span style="--i:0">🧱</span>
+                <span style="--i:1">💥</span>
+                <span style="--i:2">⚡</span>
+                <span style="--i:3">🔥</span>
+                <span style="--i:4">🏆</span>
+                <span style="--i:5">🎯</span>
+              </div>
+              <div class="game-card__emoji-big">🧱</div>
+            </div>
+            <div class="game-card__info">
+              <h3 class="game-card__title">네온 벽돌 부수기</h3>
+              <p class="game-card__desc">네온 빛이 흐르는 벽돌을 부숴라! 파워업을 모아 8개 레벨에 도전하세요.</p>
+              <div class="game-card__tags">
+                <span class="game-card__tag">🎮 아케이드</span>
+                <span class="game-card__tag">📦 파워업</span>
+                <span class="game-card__tag">🌟 8 레벨</span>
+              </div>
+              <div class="game-card__play">
+                <span>플레이하기</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer (Games Page) -->
     <footer class="footer">
       <div class="container">
         <p class="footer__text">
